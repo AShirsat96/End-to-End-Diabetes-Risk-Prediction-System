@@ -1,0 +1,24 @@
+# Core Data & Machine Learning
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+joblib>=1.4.0
+
+# Interactive Clinical Portal
+dash>=2.18.0
+dash-bootstrap-components>=1.6.0
+plotly>=5.24.0
+gunicorn>=23.0.0
+
+# AWS Cloud Inference (optional at runtime; local artifact fallback is built-in)
+boto3>=1.35.0
+
+# Automated Testing
+pytest>=8.3.0
+
+# Optional Distributed / Notebook / SageMaker Packaging Extras:
+# pyspark>=3.5.0
+# catboost>=1.2.7
+# sagemaker>=2.230.0
+# jupyter>=1.1.1
